@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-16T15:04:49.236493Z",
+  "_captured_run_id": "r_73dd8a0dfee440919cc8460ac2ea3286",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Format GSP001X has been output.",
+    "NOTE: Format GSP006X has been output.",
+    "NOTE: PROCEDURE FORMAT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
