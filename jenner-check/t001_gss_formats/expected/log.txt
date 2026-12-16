@@ -1,0 +1,58 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          PROC FORMAT;
+5
+6            VALUE GSP001X
+7              99       = "No answer"
+8              98       = "Don't know"
+9              89       = "89 or older"
+10           ;
+11           VALUE GSP002X
+12             99       = "No answer"
+13             98       = "Don't know"
+14             97       = "Not applicable"
+15           ;
+16           VALUE GSP003X
+17             2        = "Female"
+18             1        = "Male"
+19           ;
+20           VALUE GSP004X
+21             3        = "Other"
+22             2        = "Black"
+23             1        = "White"
+24             0        = "Not applicable"
+25           ;
+26           VALUE GSP005X
+27             9        = "No answer"
+28             8        = "Dont know"
+29             4        = "Not likely at all"
+30             3        = "Not very likely"
+31             2        = "Somewhat likely"
+32             1        = "Very likely"
+33             0        = "Not applicable"
+34           ;
+35           VALUE GSP006X
+36             9        = "No answer"
+37             8        = "Dont know"
+38             5        = "Very negative"
+39             4        = "Negative"
+40             3        = "Neutral"
+41             2        = "Positive"
+42             1        = "Very positive"
+43             0        = "Not applicable"
+44           ;
+45
+46
+NOTE: Format GSP001X has been output.
+NOTE: Format GSP002X has been output.
+NOTE: Format GSP003X has been output.
+NOTE: Format GSP004X has been output.
+NOTE: Format GSP005X has been output.
+NOTE: Format GSP006X has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

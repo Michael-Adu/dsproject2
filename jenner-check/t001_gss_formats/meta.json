@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gss_formats",
+  "source_file": "GSS.sas",
+  "source_blob_sha": "788a10bf54b943c283b2d40f6496f674d7d2e156",
+  "source_commit": "6207836c33c935ad23e1839427cc4d1b2aec03cb",
+  "notes": "The six PROC FORMAT value definitions (GSP001X-GSP006X) from GSS.sas, byte-identical; the DATA step and PROC CONTENTS that follow are not part of this bundle."
+}
